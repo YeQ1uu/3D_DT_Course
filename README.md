@@ -1,8 +1,8 @@
 # 3D Modelling for City Digital Twins – Student Submission
 
-**Student name:** _your name_
-**Student number:** _your number_
-**Area of interest / case study:** _short title_
+**Student name:** Yutong Zhang
+**Student number:** s3572080
+**Area of interest / case study:** University of Twente Campus Digital Twin
 
 ## How to use this repository
 
