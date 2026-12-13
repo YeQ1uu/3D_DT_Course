@@ -2,7 +2,7 @@
 
 **Student name:** Yutong Zhang
 **Student number:** s3572080
-**Area of interest / case study:** University of Twente Campus Digital Twin
+**Area of interest / case study:** Soest Urban Heat Digital Twin (CesiumJS)
 
 ## How to use this repository
 
