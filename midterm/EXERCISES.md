@@ -11,6 +11,8 @@
 
 The five exercises used the University of Twente campus as a practice area. My final course project is based on my urban heat research in Soest. I plan to bring temperature data or research results together with urban spatial layers for visualisation. My research proposal identifies CesiumJS as the platform for the three-dimensional display.
 
+**Project files:** [Download my files for exercises A1–A5 (ZIP, about 675 MB)](https://github.com/YeQ1uu/3D_DT_Course/releases/download/midterm-track-a-v1/Digital_Twins_Exercise.zip)
+
 ## Track A – no programming
 
 ### Exercise A1: Visualising existing data from AHN and 3DBAG
